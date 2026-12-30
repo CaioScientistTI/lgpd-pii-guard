@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lgpd-pii-guard"
+version = "1.0.0"
+description = "Zero-dependency Python SDK & CLI for LGPD PII detection/masking (CPF/CNPJ/PIX/BR phone/tokens), CSV formula-injection sanitization, and safe AuditLog/LLM prompt guardrails."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Caio Farias" }]
+keywords = ["lgpd", "pii", "redaction", "security", "appsec", "llm-guardrails", "privacy", "python"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+
+[project.scripts]
+lgpd-pii-guard = "lgpd_pii_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,5 +1,6 @@
 # lgpd-pii-guard
 
+[![CI — Python Unit Tests & Self-Scan](https://github.com/CaioScientistTI/lgpd-pii-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/lgpd-pii-guard/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Zero Runtime Dependencies](https://img.shields.io/badge/Runtime%20Deps-0-06264D?style=flat-square)
 ![Tests 14/14](https://img.shields.io/badge/Tests-14%2F14%20unittest-1B6B52?style=flat-square)
